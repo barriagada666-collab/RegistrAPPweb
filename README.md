@@ -1,6 +1,6 @@
 # RegistrAPPweb
 
-[![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logoColor=white&logo=html5)](https://github.com/barriagada666-collab)
+[![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&labelColor=7f1d1d&logo=html5&logoColor=white)](https://github.com/barriagada666-collab)
 
 paguina web examen 
 
